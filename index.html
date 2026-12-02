@@ -1,0 +1,1051 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国标精品9999免费观看中文版_国标舞赛事直播_标准舞教学与舞曲资源</title>
+<meta name="description" content="国标精品9999免费观看中文版聚合标准舞与拉丁舞赛事直播、教学分解、舞曲资源与选手档案，提供华尔兹、探戈、恰恰、伦巴等条目推荐与观赛路径，适合舞蹈爱好者与初学者按需查找。">
+<meta name="keywords" content="国标舞赛事直播,标准舞教学分解,拉丁舞舞曲,华尔兹探戈,舞蹈选手档案">
+<style>
+:root{
+  --ink:#141b26;
+  --ink-2:#3d4a5c;
+  --ink-3:#6b7a8f;
+  --line:#e2e7ef;
+  --line-2:#cfd8e6;
+  --bg:#f5f7fb;
+  --panel:#ffffff;
+  --brand:#0f4c81;
+  --brand-2:#1567a8;
+  --gold:#c8952f;
+  --gold-2:#f0c463;
+  --rose:#b5355c;
+  --mint:#1f8a70;
+  --radius:14px;
+  --radius-s:9px;
+  --shadow:0 1px 2px rgba(20,27,38,.05),0 8px 24px -14px rgba(20,27,38,.22);
+  --shadow-s:0 1px 2px rgba(20,27,38,.06);
+  --head-h:60px;
+  --notice-h:38px;
+  --font:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);
+  line-height:1.75;font-size:15.5px;-webkit-font-smoothing:antialiased;
+}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2);text-decoration:underline}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;letter-spacing:.01em}
+p{margin:0 0 .9em}
+ul,ol{margin:0 0 .9em;padding-left:1.25em}
+li{margin-bottom:.35em}
+button{font-family:inherit}
+
+/* ---------- 吸顶公告条 ---------- */
+.notice{
+  position:sticky;top:0;z-index:60;
+  height:var(--notice-h);display:flex;align-items:center;
+  background:linear-gradient(90deg,#0f4c81,#1567a8 60%,#1a7a9c);
+  color:#eaf3fb;font-size:13px;
+}
+.notice .wrap{display:flex;align-items:center;gap:10px;width:100%;overflow:hidden}
+.notice .dot{width:7px;height:7px;border-radius:50%;background:var(--gold-2);flex:none;box-shadow:0 0 0 3px rgba(240,196,99,.25)}
+.notice b{color:#fff;font-weight:600}
+.notice .nlist{display:flex;gap:22px;white-space:nowrap;overflow:hidden;mask-image:linear-gradient(90deg,#000 92%,transparent)}
+.notice a{color:#d9ecfb;text-decoration:none}
+.notice a:hover{color:#fff;text-decoration:underline}
+
+/* ---------- 页头 ---------- */
+.head{
+  position:sticky;top:var(--notice-h);z-index:55;
+  background:rgba(255,255,255,.96);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);height:var(--head-h);
+}
+.head .wrap{display:flex;align-items:center;gap:18px;height:100%}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand .mark{width:34px;height:34px;flex:none}
+.brand .btext{display:flex;flex-direction:column;line-height:1.15}
+.brand .bname{font-weight:800;font-size:15px;letter-spacing:.01em;color:var(--ink)}
+.brand .bsub{font-size:10.5px;color:var(--ink-3);letter-spacing:.16em;text-transform:uppercase}
+.nav{display:flex;gap:2px;margin-left:6px;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{
+  padding:7px 11px;border-radius:8px;font-size:13.5px;color:var(--ink-2);
+  white-space:nowrap;font-weight:500;
+}
+.nav a:hover{background:#eef3fa;color:var(--brand);text-decoration:none}
+.head .tools{margin-left:auto;display:flex;align-items:center;gap:10px;flex:none}
+.searchbox{position:relative;display:flex;align-items:center}
+.searchbox input{
+  width:190px;padding:7px 30px 7px 12px;border:1px solid var(--line-2);border-radius:20px;
+  font-size:13px;background:#f8fafd;color:var(--ink);outline:none;transition:.2s;
+}
+.searchbox input:focus{border-color:var(--brand-2);background:#fff;box-shadow:0 0 0 3px rgba(21,103,168,.12);width:220px}
+.searchbox .si{position:absolute;right:9px;width:15px;height:15px;color:var(--ink-3);pointer-events:none}
+.btn-mini{
+  font-size:13px;padding:7px 14px;border-radius:20px;border:1px solid var(--brand);
+  background:var(--brand);color:#fff;cursor:pointer;font-weight:600;white-space:nowrap;
+}
+.btn-mini:hover{background:var(--brand-2);border-color:var(--brand-2)}
+
+/* ---------- 布局 ---------- */
+.wrap{width:100%;max-width:1320px;margin:0 auto;padding:0 22px}
+.layout{display:grid;grid-template-columns:184px minmax(0,1fr) 272px;gap:26px;padding:26px 0 40px}
+.channel-col{position:sticky;top:calc(var(--notice-h) + var(--head-h) + 18px);align-self:start}
+.side-col{position:sticky;top:calc(var(--notice-h) + var(--head-h) + 18px);align-self:start;display:flex;flex-direction:column;gap:18px;max-height:calc(100vh - 120px);overflow-y:auto;scrollbar-width:thin}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  grid-column:1/-1;position:relative;overflow:hidden;border-radius:18px;
+  background:radial-gradient(120% 140% at 82% 12%,#17406b 0%,#0e2a47 46%,#0a1c30 100%);
+  color:#e8f0f9;box-shadow:var(--shadow);
+}
+.hero-inner{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:24px;padding:38px 38px 34px;position:relative;z-index:2}
+.hero .kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.14em;color:var(--gold-2);text-transform:uppercase;border:1px solid rgba(240,196,99,.35);padding:4px 11px;border-radius:20px;margin-bottom:16px}
+.hero h1{font-size:clamp(24px,3.2vw,36px);letter-spacing:.01em;color:#fff;margin-bottom:14px;font-weight:800}
+.hero .lede{font-size:14.5px;color:#b8cbe0;max-width:52ch;line-height:1.85;margin-bottom:20px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px}
+.cta a{
+  display:inline-flex;align-items:center;gap:7px;padding:9px 18px;border-radius:24px;font-size:13.5px;font-weight:600;
+  text-decoration:none;transition:.18s;
+}
+.cta .primary{background:linear-gradient(135deg,var(--gold),#e0b155);color:#241a04}
+.cta .primary:hover{filter:brightness(1.07);text-decoration:none;color:#241a04}
+.cta .ghost{border:1px solid rgba(200,220,240,.4);color:#dbe8f5}
+.cta .ghost:hover{background:rgba(255,255,255,.09);text-decoration:none;color:#fff}
+.hero-stats{display:flex;gap:26px;margin-top:26px;padding-top:20px;border-top:1px solid rgba(180,205,230,.18)}
+.hero-stats div{display:flex;flex-direction:column}
+.hero-stats b{font-size:19px;color:#fff;font-weight:800;letter-spacing:.02em}
+.hero-stats span{font-size:11.5px;color:#8fa9c4;letter-spacing:.05em}
+.hero-art{position:relative;display:flex;align-items:center;justify-content:center}
+.hero-art svg{width:100%;max-width:330px;height:auto;filter:drop-shadow(0 10px 30px rgba(0,0,0,.35))}
+.hero::after{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:repeating-linear-gradient(115deg,rgba(255,255,255,.032) 0 2px,transparent 2px 9px);
+}
+
+/* ---------- 通用面板 ---------- */
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-s)}
+.panel-pad{padding:20px 22px}
+.sec{margin-bottom:28px}
+.sec-head{display:flex;align-items:flex-end;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.sec-head h2{font-size:19px;letter-spacing:.01em}
+.sec-head .sub{font-size:12.5px;color:var(--ink-3);padding-bottom:2px}
+.sec-head .more{margin-left:auto;font-size:12.5px;color:var(--brand);font-weight:600}
+
+/* ---------- 左频道栏 ---------- */
+.chan{border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);overflow:hidden;box-shadow:var(--shadow-s)}
+.chan h2{font-size:11.5px;letter-spacing:.16em;color:var(--ink-3);text-transform:uppercase;padding:14px 16px 9px;font-weight:700}
+.chan ul{list-style:none;margin:0;padding:0 8px 10px}
+.chan li{margin:0}
+.chan a{
+  display:flex;align-items:center;gap:8px;padding:7.5px 9px;border-radius:8px;font-size:13.5px;color:var(--ink-2);
+  text-decoration:none;font-weight:500;
+}
+.chan a:hover{background:#eef3fa;color:var(--brand);text-decoration:none}
+.chan a .c{width:6px;height:6px;border-radius:2px;background:var(--line-2);flex:none}
+.chan a:hover .c{background:var(--brand-2)}
+.chan .cnt{margin-left:auto;font-size:11px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.chan-note{margin:14px 8px 8px;padding:12px;border-radius:10px;background:linear-gradient(160deg,#f3f7fc,#eaf1fa);border:1px solid #dce7f4}
+.chan-note p{font-size:12px;color:var(--ink-2);margin:0;line-height:1.7}
+.chan-note b{color:var(--brand);display:block;font-size:12.5px;margin-bottom:3px}
+
+/* ---------- 概览 ---------- */
+.overview p{font-size:15px;color:var(--ink-2);line-height:1.95;text-align:justify}
+.overview .lead{font-size:16px;color:var(--ink);font-weight:600;line-height:1.85}
+.ovtags{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.ovtags a{font-size:12.5px;padding:4px 11px;border-radius:16px;background:#eef3fa;color:var(--brand);font-weight:500}
+.ovtags a:hover{background:#e0ebf8;text-decoration:none}
+
+/* ---------- 精选卡片 ---------- */
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{
+  border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;box-shadow:var(--shadow-s);
+}
+.card:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(20,27,38,.06),0 14px 30px -18px rgba(20,27,38,.3);border-color:var(--line-2)}
+.card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#dfe7f1}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:.35s}
+.card:hover .thumb img{transform:scale(1.035)}
+.card .badge{
+  position:absolute;top:9px;left:9px;font-size:11px;padding:2.5px 9px;border-radius:12px;
+  background:rgba(10,28,48,.78);color:#eaf3fb;font-weight:600;letter-spacing:.03em;backdrop-filter:blur(3px);
+}
+.card .hot{
+  position:absolute;bottom:9px;right:9px;font-size:11px;padding:2.5px 8px;border-radius:10px;
+  background:rgba(255,255,255,.92);color:var(--rose);font-weight:700;font-variant-numeric:tabular-nums;
+}
+.card .body{padding:13px 15px 15px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card h3{font-size:15px;line-height:1.45}
+.card .meta{display:flex;flex-wrap:wrap;gap:5px}
+.card .meta span{font-size:11px;padding:2px 7px;border-radius:5px;background:#f1f5fa;color:var(--ink-3);border:1px solid #e6edf6}
+.card .desc{font-size:13px;color:var(--ink-2);line-height:1.72;margin:0}
+.card .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;font-size:11.5px;color:var(--ink-3);padding-top:8px;border-top:1px dashed var(--line)}
+.card .score{color:var(--gold);font-weight:800;font-size:13px;letter-spacing:.02em}
+
+/* ---------- 更新流 ---------- */
+.updates{display:flex;flex-direction:column}
+.upd{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:11px 0;border-bottom:1px dashed var(--line)}
+.upd:last-child{border-bottom:0}
+.upd .t{font-size:12px;color:var(--ink-3);font-variant-numeric:tabular-nums;font-weight:600}
+.upd .n{font-size:14px;font-weight:600;color:var(--ink)}
+.upd .n a{color:inherit}
+.upd .n a:hover{color:var(--brand);text-decoration:none}
+.upd .d{font-size:12.5px;color:var(--ink-3);line-height:1.6}
+.upd .tag{font-size:11px;padding:2px 8px;border-radius:5px;background:#eef6f3;color:var(--mint);font-weight:600;white-space:nowrap}
+.upd .tag.live{background:#fdeef2;color:var(--rose)}
+.upd .tag.new{background:#fdf5e6;color:#a67a1c}
+
+/* ---------- 分类 ---------- */
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{
+  border:1px solid var(--line);border-radius:var(--radius-s);background:var(--panel);padding:14px 13px;
+  display:flex;flex-direction:column;gap:5px;transition:.18s;text-decoration:none;color:inherit;box-shadow:var(--shadow-s);
+}
+.cat:hover{border-color:var(--brand-2);background:#f7fbff;text-decoration:none;transform:translateY(-1px)}
+.cat .cn{font-size:14px;font-weight:700;color:var(--ink);display:flex;align-items:center;gap:6px}
+.cat .cn i{width:7px;height:7px;border-radius:50%;background:var(--brand-2);flex:none;font-style:normal}
+.cat .cd{font-size:11.5px;color:var(--ink-3);line-height:1.55}
+.cat .cc{font-size:11px;color:var(--gold);font-weight:700;margin-top:2px}
+
+/* ---------- 深度解析 ---------- */
+.deep{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px;box-shadow:var(--shadow-s)}
+.deep h2{font-size:20px;margin-bottom:14px}
+.deep h3{font-size:15.5px;color:var(--brand);margin:20px 0 8px;padding-left:11px;border-left:3px solid var(--gold);line-height:1.4}
+.deep h3:first-of-type{margin-top:6px}
+.deep p{font-size:14.5px;color:var(--ink-2);line-height:1.95;text-align:justify}
+.deep ul{font-size:14.5px;color:var(--ink-2);line-height:1.9}
+.deep li b{color:var(--ink)}
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
+.cmp div{background:#f6f9fd;border:1px solid #e4ecf6;border-radius:10px;padding:12px 14px}
+.cmp b{display:block;font-size:13.5px;color:var(--brand);margin-bottom:4px}
+.cmp span{font-size:13px;color:var(--ink-2);line-height:1.7}
+
+/* ---------- 消费路径 ---------- */
+.steps{counter-reset:s;display:flex;flex-direction:column;gap:12px}
+.step{display:grid;grid-template-columns:36px minmax(0,1fr);gap:13px;align-items:start}
+.step .num{
+  counter-increment:s;width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(140deg,#0f4c81,#1a7a9c);color:#fff;font-weight:800;font-size:14px;flex:none;
+}
+.step .num::before{content:counter(s,decimal-leading-zero)}
+.step h4{font-size:14.5px;margin-bottom:3px}
+.step p{font-size:13.5px;color:var(--ink-2);margin:0;line-height:1.75}
+
+/* ---------- FAQ ---------- */
+.faq details{border:1px solid var(--line);border-radius:10px;background:var(--panel);margin-bottom:9px;overflow:hidden;transition:.18s}
+.faq details[open]{border-color:var(--line-2);box-shadow:var(--shadow-s)}
+.faq summary{
+  padding:13px 44px 13px 16px;font-size:14px;font-weight:600;cursor:pointer;position:relative;list-style:none;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"";position:absolute;right:16px;top:50%;width:8px;height:8px;border-right:2px solid var(--ink-3);
+  border-bottom:2px solid var(--ink-3);transform:translateY(-70%) rotate(45deg);transition:.2s;
+}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg);border-color:var(--brand)}
+.faq summary:hover{color:var(--brand)}
+.faq .ans{padding:0 16px 15px;font-size:13.5px;color:var(--ink-2);line-height:1.85}
+
+/* ---------- 评论 ---------- */
+.cmts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:13px 15px;box-shadow:var(--shadow-s)}
+.cmt .who{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.cmt .av{width:26px;height:26px;border-radius:50%;background:linear-gradient(140deg,#cfe0f2,#9dbcdc);color:#20456b;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;flex:none}
+.cmt .nm{font-size:13px;font-weight:700;color:var(--ink)}
+.cmt .tm{font-size:11px;color:var(--ink-3);margin-left:auto;font-variant-numeric:tabular-nums}
+.cmt p{font-size:13px;color:var(--ink-2);margin:0;line-height:1.72}
+.cmt .lv{font-size:10.5px;padding:1px 6px;border-radius:4px;background:#fdf5e6;color:#a67a1c;font-weight:700}
+
+/* ---------- 资讯 ---------- */
+.news{display:flex;flex-direction:column;gap:0}
+.news article{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;padding:13px 0;border-bottom:1px dashed var(--line)}
+.news article:last-child{border-bottom:0}
+.news .ni{width:104px;height:72px;border-radius:8px;overflow:hidden;background:#dfe7f1;flex:none}
+.news .ni img{width:100%;height:100%;object-fit:cover}
+.news h4{font-size:14px;margin-bottom:3px}
+.news h4 a{color:var(--ink)}
+.news h4 a:hover{color:var(--brand);text-decoration:none}
+.news .nd{font-size:12.5px;color:var(--ink-3);line-height:1.65;margin:0 0 4px}
+.news time{font-size:11px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+
+/* ---------- 相关推荐 标签索引 ---------- */
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags a{
+  font-size:13px;padding:6px 14px;border-radius:8px;border:1px solid var(--line-2);background:var(--panel);
+  color:var(--ink-2);font-weight:500;transition:.16s;
+}
+.tags a:hover{border-color:var(--brand-2);color:var(--brand);background:#f6faff;text-decoration:none}
+
+/* ---------- 榜单 ---------- */
+.rank{display:flex;flex-direction:column;gap:0}
+.rank a{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--line);color:var(--ink);text-decoration:none}
+.rank a:last-child{border-bottom:0}
+.rank a:hover{color:var(--brand)}
+.rank .rk{font-size:12px;font-weight:800;color:var(--ink-3);font-variant-numeric:tabular-nums;text-align:center}
+.rank a:nth-child(-n+3) .rk{color:#fff;background:linear-gradient(140deg,var(--gold),#e0b155);border-radius:5px;padding:1px 0}
+.rank .rn{font-size:13.5px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank .rv{font-size:11.5px;color:var(--rose);font-weight:700;font-variant-numeric:tabular-nums}
+
+/* ---------- 右栏面板 ---------- */
+.side-panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-s)}
+.side-panel h2{font-size:13px;padding:13px 16px 10px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:7px}
+.side-panel h2 i{width:3px;height:13px;border-radius:2px;background:var(--gold);font-style:normal}
+.side-panel .in{padding:12px 16px}
+.side-panel .in.tight{padding:6px 10px 10px}
+.side-list{list-style:none;margin:0;padding:0}
+.side-list li{display:flex;gap:9px;align-items:baseline;padding:7px 0;border-bottom:1px dashed var(--line);font-size:13px}
+.side-list li:last-child{border-bottom:0}
+.side-list .n{color:var(--ink-2);line-height:1.6}
+.side-list .n a{color:inherit}
+.side-list .n a:hover{color:var(--brand);text-decoration:none}
+.side-list .t{font-size:11px;color:var(--ink-3);margin-left:auto;white-space:nowrap;font-variant-numeric:tabular-nums}
+.side-note{font-size:12px;color:var(--ink-3);line-height:1.7;margin:10px 16px 14px;padding:10px 12px;border-radius:8px;background:#f6f9fd;border:1px solid #e6eef8}
+
+/* ---------- 空结果 ---------- */
+.empty{display:none;padding:22px 16px;text-align:center;font-size:13.5px;color:var(--ink-3);border:1px dashed var(--line-2);border-radius:10px;background:#fafcff}
+.empty.on{display:block}
+
+/* ---------- 页脚 ---------- */
+.foot{background:#0e1a29;color:#9fb4cc;margin-top:14px;font-size:13px}
+.foot .fin{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:28px;padding:36px 0 26px}
+.foot .fbrand{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.foot .fbrand .mark{width:30px;height:30px}
+.foot .fname{font-size:15px;font-weight:800;color:#fff}
+.foot p{line-height:1.8;margin:0 0 8px;color:#8fa5bd}
+.foot h4{font-size:12.5px;color:#fff;letter-spacing:.1em;margin-bottom:11px;text-transform:uppercase}
+.foot ul{list-style:none;margin:0;padding:0}
+.foot li{margin-bottom:7px}
+.foot a{color:#9fb4cc;font-size:12.5px}
+.foot a:hover{color:#fff;text-decoration:none}
+.foot .bot{border-top:1px solid #1e2f44;padding:15px 0 26px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:11.5px;color:#6d8299}
+.foot .bot span{line-height:1.7}
+
+/* ---------- 锚点偏移 ---------- */
+[id]{scroll-margin-top:calc(var(--notice-h) + var(--head-h) + 16px)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1080px){
+  .layout{grid-template-columns:170px minmax(0,1fr);gap:22px}
+  .side-col{position:static;max-height:none;grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-inner{grid-template-columns:1fr;padding:32px 28px}
+  .hero-art{display:none}
+  .foot .fin{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .notice .nlist{gap:16px}
+  .head .tools .searchbox input{width:150px}
+  .head .tools .searchbox input:focus{width:170px}
+  .nav{display:none}
+  .cats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cmts{grid-template-columns:1fr}
+}
+@media (max-width:740px){
+  .wrap{padding:0 14px}
+  .layout{grid-template-columns:1fr;gap:18px;padding:16px 0 30px}
+  .channel-col{position:static}
+  .chan ul{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px;padding:0 10px 12px;scrollbar-width:none}
+  .chan ul::-webkit-scrollbar{display:none}
+  .chan li{flex:none}
+  .chan a{background:#f4f8fd;border:1px solid #e6eef8;font-size:12.5px;padding:6px 12px;border-radius:20px}
+  .chan .cnt{display:none}
+  .chan-note{display:none}
+  .side-col{grid-template-columns:1fr}
+  .hero-inner{padding:26px 20px}
+  .hero-stats{gap:18px;flex-wrap:wrap}
+  .cards{grid-template-columns:1fr}
+  .upd{grid-template-columns:48px minmax(0,1fr);row-gap:3px}
+  .upd .tag{grid-column:2;justify-self:start;margin-top:2px}
+  .deep{padding:20px 17px}
+  .cmp{grid-template-columns:1fr}
+  .news article{grid-template-columns:84px minmax(0,1fr);gap:11px}
+  .news .ni{width:84px;height:62px}
+  .foot .fin{grid-template-columns:1fr;gap:20px;padding:28px 0 20px}
+  .head .tools .searchbox{display:none}
+  .notice .nlist{gap:14px;font-size:12px}
+}
+@media (max-width:420px){
+  .hero h1{font-size:22px}
+  .cats{grid-template-columns:1fr}
+  .cta a{flex:1;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="notice" role="region" aria-label="站内更新公告">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <b>本周更新</b>
+    <div class="nlist">
+      <a href="#updates">新增 14 段赛事回放与 6 组教学分解</a>
+      <a href="#updates">黑池冬季赛标准舞决赛已上线</a>
+      <a href="#news">《维也纳华尔兹基础十二步》第 3 集更新</a>
+    </div>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="国标精品9999免费观看中文版 首页">
+      <svg class="mark" viewBox="0 0 40 40" role="img" aria-label="品牌图形：双人舞剪影与节拍环">
+        <defs>
+          <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#0f4c81"/><stop offset="1" stop-color="#1a7a9c"/>
+          </linearGradient>
+        </defs>
+        <circle cx="20" cy="20" r="18.5" fill="url(#bg1)"/>
+        <circle cx="20" cy="20" r="14.5" fill="none" stroke="#f0c463" stroke-width="1.1" stroke-dasharray="3 3" opacity=".85"/>
+        <circle cx="20" cy="12.4" r="2.9" fill="#fff"/>
+        <path d="M20 15.6c-2.5 0-4 1.8-4 4.2v4.1l1.9.9v5.1h4.2v-5.1l1.9-.9v-4.1c0-2.4-1.5-4.2-4-4.2z" fill="#fff"/>
+        <path d="M27.6 24.5c1.6-.9 2.4-2.6 2.4-4.6" stroke="#f0c463" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+        <circle cx="12.4" cy="26.6" r="1.5" fill="#f0c463"/>
+      </svg>
+      <span class="btext">
+        <span class="bname">国标精品9999免费观看中文版</span>
+        <span class="bsub">Dance Standard · 赛事 · 教学</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="频道导航">
+      <a href="#overview">领域概览</a>
+      <a href="#picks">精选条目</a>
+      <a href="#updates">最新更新</a>
+      <a href="#cats">分类入口</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观赛路径</a>
+      <a href="#faq">常见问答</a>
+      <a href="#review">舞友评论</a>
+      <a href="#news">相关资讯</a>
+    </nav>
+    <div class="tools">
+      <div class="searchbox">
+        <label for="q" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">站内查找条目</label>
+        <input id="q" type="search" placeholder="查找舞种 / 曲目 / 选手" autocomplete="off">
+        <svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6" stroke-linecap="round"/></svg>
+      </div>
+      <button class="btn-mini" type="button" id="toTop">返回顶部</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<div class="wrap">
+  <div class="layout">
+
+    <!-- 左频道栏 -->
+    <aside class="channel-col">
+      <nav class="chan" aria-labelledby="chan-title">
+        <h2 id="chan-title">频道索引</h2>
+        <ul>
+          <li><a href="#cats"><span class="c"></span>标准舞　　　<span class="cnt">28</span></a></li>
+          <li><a href="#cats"><span class="c"></span>拉丁舞　　　<span class="cnt">31</span></a></li>
+          <li><a href="#picks"><span class="c"></span>赛事回放　　<span class="cnt">19</span></a></li>
+          <li><a href="#updates"><span class="c"></span>教学分解　　<span class="cnt">24</span></a></li>
+          <li><a href="#cats"><span class="c"></span>舞曲资源　　<span class="cnt">16</span></a></li>
+          <li><a href="#rank"><span class="c"></span>选手档案　　<span class="cnt">12</span></a></li>
+          <li><a href="#cats"><span class="c"></span>基本功训练　<span class="cnt">15</span></a></li>
+          <li><a href="#guide"><span class="c"></span>观赛入门　　<span class="cnt">9</span></a></li>
+          <li><a href="#cats"><span class="c"></span>舞鞋服饰　　<span class="cnt">11</span></a></li>
+          <li><a href="#review"><span class="c"></span>舞友讨论　　<span class="cnt">37</span></a></li>
+        </ul>
+        <div class="chan-note">
+          <p><b>今晚开赛</b>黑池冬季赛·标准舞五项决赛 20:30 开赛，赛前 15 分钟开放热身机位。</p>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- 主内容 -->
+    <div class="main-col">
+
+      <!-- 首屏 -->
+      <section class="hero" aria-labelledby="h1title">
+        <div class="hero-inner">
+          <div>
+            <span class="kicker">Dance Standard · 赛事与教学</span>
+            <h1 id="h1title">国标精品9999免费观看中文版</h1>
+            <p class="lede">从黑池到国内分站赛的标准舞、拉丁舞回放，到华尔兹、探戈、恰恰、伦巴的逐拍教学分解，再到可直接练习的舞曲与选手档案，按舞种与阶段逐层整理。</p>
+            <div class="cta">
+              <a class="primary" href="#picks">查看精选条目</a>
+              <a class="ghost" href="#updates">最新赛事回放</a>
+              <a class="ghost" href="#guide">第一次怎么看</a>
+            </div>
+            <div class="hero-stats">
+              <div><b>142</b><span>赛事回放</span></div>
+              <div><b>96</b><span>教学分解</span></div>
+              <div><b>58</b><span>舞曲与配乐</span></div>
+              <div><b>12</b><span>选手档案</span></div>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <svg viewBox="0 0 320 260" role="presentation">
+              <defs>
+                <linearGradient id="hg" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#f0c463" stop-opacity=".95"/>
+                  <stop offset="1" stop-color="#c8952f" stop-opacity=".2"/>
+                </linearGradient>
+                <linearGradient id="hg2" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#7ec8e3" stop-opacity=".9"/>
+                  <stop offset="1" stop-color="#2a7fa8" stop-opacity=".35"/>
+                </linearGradient>
+              </defs>
+              <ellipse cx="160" cy="228" rx="118" ry="16" fill="#0a1c30" opacity=".55"/>
+              <!-- 舞池地板线 -->
+              <path d="M32 210 L288 210" stroke="#3d6c94" stroke-width="1.2" opacity=".7"/>
+              <path d="M60 220 L260 220" stroke="#3d6c94" stroke-width="1" opacity=".45"/>
+              <!-- 女舞者 -->
+              <g>
+                <circle cx="196" cy="66" r="13" fill="url(#hg)"/>
+                <path d="M196 81c-13 0-21 10-21 24v34l9 6v40h24v-40l9-6V105c0-14-8-24-21-24z" fill="url(#hg)"/>
+                <path d="M175 145 L150 196 L162 200 L186 152 Z" fill="#f0c463" opacity=".7"/>
+                <path d="M217 145 L244 194 L232 199 L206 152 Z" fill="#f0c463" opacity=".55"/>
+              </g>
+              <!-- 男舞者 -->
+              <g>
+                <circle cx="120" cy="60" r="12" fill="url(#hg2)"/>
+                <path d="M120 74c-14 0-23 11-23 26v36l10 6v42h26v-42l10-6V100c0-15-9-26-23-26z" fill="url(#hg2)"/>
+                <path d="M97 142 L74 192 L86 197 L108 149 Z" fill="#7ec8e3" opacity=".6"/>
+              </g>
+              <!-- 节拍环 -->
+              <circle cx="160" cy="140" r="86" fill="none" stroke="#f0c463" stroke-width="1" stroke-dasharray="2 8" opacity=".55"/>
+              <circle cx="160" cy="140" r="108" fill="none" stroke="#7ec8e3" stroke-width="1" stroke-dasharray="1 12" opacity=".35"/>
+              <!-- 音符 -->
+              <g fill="#f0c463" opacity=".8">
+                <circle cx="70" cy="112" r="4"/><rect x="73" y="88" width="2.4" height="24"/>
+                <circle cx="252" cy="120" r="3.4"/><rect x="254.6" y="99" width="2" height="21"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1 领域概览 -->
+      <section class="sec panel panel-pad overview" id="overview" aria-labelledby="ov-title">
+        <div class="sec-head">
+          <h2 id="ov-title">标准舞与拉丁舞：这个领域里都有什么</h2>
+          <span class="sub">十支舞、两套体系、三类内容</span>
+        </div>
+        <p class="lead">国际标准舞分成标准舞与拉丁舞两大体系，各自五支舞，构成了这个领域最基础的分类骨架。</p>
+        <p>标准舞一侧是华尔兹、探戈、维也纳华尔兹、狐步与快步，动作强调升降、摆荡与两人框架的稳定，观赏时看的是移动轨迹是否连贯、重心转换是否干净。拉丁舞一侧是恰恰、桑巴、伦巴、斗牛与牛仔，节奏更快、身体对抗更强，恰恰的切分音、伦巴的重拍下沉、桑巴的弹动，都是评分的落脚点。国标精品9999免费观看中文版把这两套体系拆成赛事回放、教学分解与舞曲资源三条线，方便按舞种逐步深入。</p>
+        <p>当前值得关注的具体内容有：黑池冬季赛标准舞五项决赛的完整回放、国内分站赛拉丁舞新秀组的评分表解析、《维也纳华尔兹基础十二步》连载教学、以及一批 32 小节标准速度的练习舞曲。对刚开始接触的人来说，先分清标准舞与拉丁舞的观赛重点，再选一支舞作为主攻方向，比一次性看遍十支舞更有效率。选手档案板块收录了 12 位现役选手的赛场风格与代表套路，可作为模仿与比较的参照。</p>
+        <div class="ovtags">
+          <a href="#picks">华尔兹升降</a>
+          <a href="#picks">探戈甩头</a>
+          <a href="#picks">恰恰切分音</a>
+          <a href="#picks">伦巴重拍</a>
+          <a href="#deep">评分维度</a>
+          <a href="#updates">赛事回放</a>
+          <a href="#cats">舞曲资源</a>
+        </div>
+      </section>
+
+      <!-- 2 精选推荐 -->
+      <section class="sec" id="picks" aria-labelledby="pick-title">
+        <div class="sec-head">
+          <h2 id="pick-title">精选内容推荐</h2>
+          <span class="sub">按条目名可直接搜索</span>
+          <a class="more" href="#updates">更多更新 →</a>
+        </div>
+        <div class="cards" id="pickGrid">
+
+          <article class="card" data-k="华尔兹 标准舞 黑池 决赛">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/guobiao-waltz01/400/300" width="400" height="300" loading="lazy" alt="黑池冬季赛华尔兹决赛舞池全景">
+              <span class="badge">赛事回放</span>
+              <span class="hot">热度 9.6</span>
+            </div>
+            <div class="body">
+              <h3>黑池冬季赛·华尔兹五项决赛</h3>
+              <div class="meta"><span>标准舞</span><span>决赛</span><span>1080P</span></div>
+              <p class="desc">完整呈现六对选手的三轮角逐，含升降与摆荡的高机位特写。适合观察顶尖选手如何处理右转步的重心衔接。</p>
+              <div class="foot"><span>时长 2 小时 14 分</span><span class="score">9.6</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-k="探戈 标准舞 教学 甩头">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/guobiao-tango02/400/300" width="400" height="300" loading="lazy" alt="探戈双人框架与甩头动作分解演示">
+              <span class="badge">教学分解</span>
+              <span class="hot">热度 9.2</span>
+            </div>
+            <div class="body">
+              <h3>探戈常步与甩头分解·第 4 讲</h3>
+              <div class="meta"><span>探戈</span><span>逐拍讲解</span><span>慢速示范</span></div>
+              <p class="desc">把常步、 Progressive Side Step 与甩头拆成八拍逐段演示，重点讲清头部转向与脚步落地的先后顺序。</p>
+              <div class="foot"><span>更新至第 4 讲</span><span class="score">9.2</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-k="恰恰 拉丁舞 切分音 新秀组">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/guobiao-chacha03/400/300" width="400" height="300" loading="lazy" alt="拉丁舞恰恰新秀组比赛现场">
+              <span class="badge">赛事回放</span>
+              <span class="hot">热度 8.9</span>
+            </div>
+            <div class="body">
+              <h3>国内分站赛·恰恰新秀组半决赛</h3>
+              <div class="meta"><span>拉丁舞</span><span>新秀组</span><span>评分表</span></div>
+              <p class="desc">附裁判逐项评分，能看到切分音处理与髋部动作在分数上的具体差异，适合对照自己的练习录像看。</p>
+              <div class="foot"><span>时长 58 分钟</span><span class="score">8.9</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-k="维也纳华尔兹 基础十二步 入门">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/guobiao-vwaltz04/400/300" width="400" height="300" loading="lazy" alt="维也纳华尔兹基础十二步教学封面">
+              <span class="badge">连载教学</span>
+              <span class="hot">热度 9.4</span>
+            </div>
+            <div class="body">
+              <h3>维也纳华尔兹基础十二步</h3>
+              <div class="meta"><span>维也纳华尔兹</span><span>入门</span><span>连载中</span></div>
+              <p class="desc">从右转步、左转步到换向步，按十二步顺序编排，每步配左右脚轨迹图，适合零基础建立第一套完整套路。</p>
+              <div class="foot"><span>更新至第 3 集</span><span class="score">9.4</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-k="伦巴 拉丁舞 重拍 基本功">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/guobiao-rumba05/400/300" width="400" height="300" loading="lazy" alt="伦巴重拍下沉与髋部控制练习">
+              <span class="badge">基本功训练</span>
+              <span class="hot">热度 8.7</span>
+            </div>
+            <div class="body">
+              <h3>伦巴重拍下沉与髋部控制</h3>
+              <div class="meta"><span>伦巴</span><span>重心练习</span><span>配节拍器</span></div>
+              <p class="desc">用 4/4 拍慢速伴奏，把 2、3、4-1 的重拍位移拆成可跟练的十六组，解决下沉不到位与髋部僵硬。</p>
+              <div class="foot"><span>时长 26 分钟</span><span class="score">8.7</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-k="快步 标准舞 赛场 节奏">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/guobiao-quick06/400/300" width="400" height="300" loading="lazy" alt="快步舞赛场高速移动与节奏控制">
+              <span class="badge">赛事回放</span>
+              <span class="hot">热度 8.4</span>
+            </div>
+            <div class="body">
+              <h3>快步舞·全国锦标赛职业组决赛</h3>
+              <div class="meta"><span>快步</span><span>职业组</span><span>高机位</span></div>
+              <p class="desc">快步舞最考验节奏密度，这场的四对选手在追步与锁步处理上差异明显，适合比较不同选手的节奏取舍。</p>
+              <div class="foot"><span>时长 41 分钟</span><span class="score">8.4</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-k="桑巴 拉丁舞 弹动 舞曲">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/guobiao-samba07/400/300" width="400" height="300" loading="lazy" alt="桑巴弹动练习与标准速度舞曲封面">
+              <span class="badge">舞曲资源</span>
+              <span class="hot">热度 8.6</span>
+            </div>
+            <div class="body">
+              <h3>桑巴练习舞曲·50 小节标准速</h3>
+              <div class="meta"><span>桑巴</span><span>标准速度</span><span>可循环</span></div>
+              <p class="desc">按比赛常用速度录制，前 8 小节带数拍人声，之后纯音乐循环，适合把弹动动作练到不用分心数拍。</p>
+              <div class="foot"><span>时长 5 分 20 秒</span><span class="score">8.6</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-k="狐步 标准舞 移动轨迹 解析">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/guobiao-foxtrot08/400/300" width="400" height="300" loading="lazy" alt="狐步舞移动轨迹与升降解析">
+              <span class="badge">深度解析</span>
+              <span class="hot">热度 8.3</span>
+            </div>
+            <div class="body">
+              <h3>狐步舞的移动轨迹怎么看</h3>
+              <div class="meta"><span>狐步</span><span>轨迹分析</span><span>慢放对比</span></div>
+              <p class="desc">用俯视机位叠加轨迹线，把羽步、转步与外侧换步的走位画出来，看清为什么同样的步序会跳出不同路线。</p>
+              <div class="foot"><span>时长 33 分钟</span><span class="score">8.3</span></div>
+            </div>
+          </article>
+
+        </div>
+        <div class="empty" id="empty1">没有匹配的条目，换个舞种名或选手名再试一次。</div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="sec panel panel-pad" id="updates" aria-labelledby="upd-title">
+        <div class="sec-head">
+          <h2 id="upd-title">最新更新与赛程动态</h2>
+          <span class="sub">按发布时间排列</span>
+        </div>
+        <div class="updates">
+          <div class="upd"><span class="t">11-29</span><div><span class="n"><a href="#picks">黑池冬季赛·华尔兹五项决赛回放</a></span><div class="d">六对选手三轮完整版已上线，含裁判逐项评分字幕。</div></div><span class="tag new">新增</span></div>
+          <div class="upd"><span class="t">11-29</span><div><span class="n"><a href="#picks">探戈常步与甩头分解·第 4 讲</a></span><div class="d">新增慢速 0.5 倍速示范与常见错误对照。</div></div><span class="tag new">新增</span></div>
+          <div class="upd"><span class="t">11-28</span><div><span class="n"><a href="#news">维也纳华尔兹基础十二步·第 3 集</a></span><div class="d">本集讲换向步，配左右脚轨迹图与节拍提示。</div></div><span class="tag">更新</span></div>
+          <div class="upd"><span class="t">11-28</span><div><span class="n">今晚 20:30 标准舞五项决赛直播</span><div class="d">赛前 15 分钟开放热身机位，可切换多机位视角。</div></div><span class="tag live">直播</span></div>
+          <div class="upd"><span class="t">11-27</span><div><span class="n"><a href="#picks">国内分站赛·恰恰新秀组半决赛</a></span><div class="d">评分表同步放出，可对照选手编号查看每项得分。</div></div><span class="tag">更新</span></div>
+          <div class="upd"><span class="t">11-27</span><div><span class="n">伦巴重拍下沉与髋部控制</span><div class="d">新增十六组跟练片段，支持循环播放单组。</div></div><span class="tag">更新</span></div>
+          <div class="upd"><span class="t">11-26</span><div><span class="n">桑巴练习舞曲·50 小节标准速</span><div class="d">补齐无人生版本，方便长时间循环练习。</div></div><span class="tag new">新增</span></div>
+          <div class="upd"><span class="t">11-25</span><div><span class="n"><a href="#rank">选手档案：林知远</a></span><div class="d">补充近三年赛场成绩与代表套路拆解。</div></div><span class="tag">更新</span></div>
+          <div class="upd"><span class="t">11-25</span><div><span class="n">快步舞·全国锦标赛职业组决赛</span><div class="d">新增高机位视角与追步段落的慢放标记。</div></div><span class="tag">更新</span></div>
+          <div class="upd"><span class="t">11-24</span><div><span class="n">狐步舞的移动轨迹怎么看</span><div class="d">补入俯视轨迹叠加图层，可单独开关路线线。</div></div><span class="tag">更新</span></div>
+        </div>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="sec" id="cats" aria-labelledby="cat-title">
+        <div class="sec-head">
+          <h2 id="cat-title">分类入口</h2>
+          <span class="sub">按舞种与用途划分</span>
+        </div>
+        <div class="cats">
+          <a class="cat" href="#picks"><span class="cn"><i></i>华尔兹</span><span class="cd">升降、摆荡与右转步的基础体系</span><span class="cc">28 条内容</span></a>
+          <a class="cat" href="#picks"><span class="cn"><i></i>探戈</span><span class="cd">常步、甩头与两人框架的对抗</span><span class="cc">21 条内容</span></a>
+          <a class="cat" href="#picks"><span class="cn"><i></i>维也纳华尔兹</span><span class="cd">高速旋转与换向步的连贯处理</span><span class="cc">13 条内容</span></a>
+          <a class="cat" href="#picks"><span class="cn"><i></i>狐步</span><span class="cd">移动轨迹与外侧换步的路线判断</span><span class="cc">11 条内容</span></a>
+          <a class="cat" href="#picks"><span class="cn"><i></i>恰恰</span><span class="cd">切分音与髋部动作的节奏落点</span><span class="cc">19 条内容</span></a>
+          <a class="cat" href="#picks"><span class="cn"><i></i>伦巴</span><span class="cd">重拍下沉与身体线条的延展</span><span class="cc">17 条内容</span></a>
+          <a class="cat" href="#picks"><span class="cn"><i></i>桑巴</span><span class="cd">弹动节奏与标准速度练习曲</span><span class="cc">14 条内容</span></a>
+          <a class="cat" href="#picks"><span class="cn"><i></i>教学分解</span><span class="cd">逐拍慢速示范与常见错误对照</span><span class="cc">24 条内容</span></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="sec deep" id="deep" aria-labelledby="deep-title">
+        <h2 id="deep-title">深度解析：同一支舞，分数差在哪里</h2>
+        <p>看比赛时最容易产生的疑问是：两对选手跳的步序几乎一样，为什么分数拉开一截。答案通常不在步序本身，而在几个可以被具体拆开的维度上。国标精品9999免费观看中文版在每条回放下都标注了这些维度，方便对照着看。</p>
+
+        <h3>一、节奏处理：是踩在拍上还是踩在拍里</h3>
+        <p>基础层面要求每一拍落在正确位置，进阶层面看的是拍内分配。以恰恰为例，2、3、4-1 三个重拍之间还有切分，选手是把重心提前半拍还是压到最后，会直接影响动作的松弛感。伦巴更明显：重拍下沉如果只是膝盖弯曲，看上去像蹲；如果是脚踝到髋部的连续传导，线条才是完整的。判断方法很简单，把回放调到 0.5 倍速，看脚落地那一刻髋部是否已经到位。</p>
+
+        <h3>二、两人框架：谁在带、谁在跟、有没有互相抵消</h3>
+        <p>标准舞的框架讲究稳定的共同重心，拉丁舞则允许更多对抗。常见问题是双方都在用力，结果反而僵住。观察技巧是看转身与换向的瞬间：好的配合里，领舞者的信号在身体接触点就能读出，跟随者的反应几乎同步；差的配合会出现半拍延迟，动作看起来是被拽过去的。</p>
+
+        <div class="cmp">
+          <div><b>标准舞看点</b><span>移动轨迹是否连贯、升降是否自然、两人框架是否稳定、脚步是否贴地。</span></div>
+          <div><b>拉丁舞看点</b><span>重拍是否到位、髋部与肩部的分离度、切分音处理、动作幅度与音乐是否匹配。</span></div>
+        </div>
+
+        <h3>三、音乐性：动作是配合音乐还是盖过音乐</h3>
+        <p>同一套步序，放慢速度跳和按比赛速度跳，听感完全不同。音乐性强弱的关键在于动作的起止点是否与乐句呼吸一致。快步舞里如果全程用同一个力度，观众会觉得喘不过气；顶尖选手会在乐句末尾收一点幅度，下一句再放出来，这种收放就是分数的来源。</p>
+
+        <h3>四、评分维度之间的权重差别</h3>
+        <ul>
+          <li><b>技术质量</b>：脚步准确性、姿态、平衡，权重最高，也是最容易通过回放对比看出来的。</li>
+          <li><b>音乐表现</b>：节奏准确与乐句处理，差距往往出现在后半段体力下降时。</li>
+          <li><b>双人配合</b>：框架稳定与信号清晰度，新秀组与职业组的主要分水岭。</li>
+          <li><b>编舞与呈现</b>：套路是否有记忆点，是否与舞种气质相符，权重相对靠后但影响观感。</li>
+        </ul>
+        <p>理解了这几个维度，再看国标精品9999免费观看中文版里的赛事回放，就不会只停留在“哪对更好看”的层面，而是能说出具体差在哪一拍、哪一个换向。</p>
+      </section>
+
+      <!-- 6 观赛路径 -->
+      <section class="sec panel panel-pad" id="guide" aria-labelledby="guide-title">
+        <div class="sec-head">
+          <h2 id="guide-title">观赛与练习路径：先看什么、怎么判断</h2>
+          <span class="sub">按投入时间排序</span>
+        </div>
+        <div class="steps">
+          <div class="step"><span class="num"></span><div><h4>先锁定一支舞，不要十支一起看</h4><p>标准舞从华尔兹入手，拉丁舞从伦巴入手，这两支速度较慢、动作线条清楚，最容易看出对错。国标精品9999免费观看中文版的入门推荐也按这个顺序排列。</p></div></div>
+          <div class="step"><span class="num"></span><div><h4>用决赛回放建立“好”的标准</h4><p>先看一场完整决赛，不做逐拍分析，只记住整体观感。有了这个基准，再去看教学分解时才知道每个要求指向什么效果。</p></div></div>
+          <div class="step"><span class="num"></span><div><h4>对照评分表看差异</h4><p>挑一场带评分表的回放，先自己给三对选手排序，再对照裁判分数。分歧大的地方，往往就是你还没看懂的维度。</p></div></div>
+          <div class="step"><span class="num"></span><div><h4>用分解教学校准自己的动作</h4><p>把自己的练习录像和慢速示范并排放，重点比对脚落地时刻的髋部位置与两人接触点的稳定性，比反复看完整套路有效得多。</p></div></div>
+          <div class="step"><span class="num"></span><div><h4>判断一个条目值不值得投入时间</h4><p>看三点：是否标注了舞种与组别、是否有多机位或慢放、是否附评分或讲解。三项齐全的条目通常能反复看，只有单一机位的纯记录适合泛看。</p></div></div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="sec" id="faq" aria-labelledby="faq-title">
+        <div class="sec-head">
+          <h2 id="faq-title">常见问答</h2>
+          <span class="sub">关于舞种、进度与判断标准</span>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>标准舞和拉丁舞的主要区别是什么？</summary>
+            <div class="ans">最直观的差别在两人框架与重心：标准舞保持稳定的共同重心、贴地移动，动作以升降与摆荡为主；拉丁舞允许更多身体分离与对抗，重心变化更频繁，髋部动作更突出。入门时标准舞先学华尔兹、拉丁舞先学伦巴，能最快体会两者的不同。</div>
+          </details>
+          <details>
+            <summary>第一次接触，从哪一支舞开始看比较好？</summary>
+            <div class="ans">如果只是想看懂比赛，建议从华尔兹决赛回放入手，速度慢、线条清楚，容易分辨好坏。如果想自己练，从维也纳华尔兹基础十二步这类成套教学开始，十二步的框架完整，学完就能跳一段完整套路。</div>
+          </details>
+          <details>
+            <summary>华尔兹和维也纳华尔兹看起来很像，区别在哪？</summary>
+            <div class="ans">维也纳华尔兹只由右转步、左转步和换向步构成，速度明显更快，旋转是连续不断的；华尔兹步型更多，有升降、摆荡与外侧换步，节奏更从容。判断方法看旋转是否连贯：几乎不停在转的多半是维也纳华尔兹。</div>
+          </details>
+          <details>
+            <summary>赛事回放一般多久更新一次？</summary>
+            <div class="ans">分站赛通常在赛后三到五天内上线完整回放，决赛场次会更快，部分场次当晚就能看到。教学分解按周更新，连载类内容一般每周一集，具体进度可以在最新更新列表里核对。</div>
+          </details>
+          <details>
+            <summary>拉丁舞的评判标准通常看哪些方面？</summary>
+            <div class="ans">主要看技术质量、音乐表现、双人配合与编舞呈现四项。技术质量包含脚步准确、姿态与平衡；音乐表现看节奏是否准确、乐句是否有处理；双人配合看信号是否清晰；编舞呈现看套路是否有记忆点。恰恰与桑巴速度更快，节奏处理的权重会更突出。</div>
+          </details>
+          <details>
+            <summary>练习舞曲的速度和比赛速度一样吗？</summary>
+            <div class="ans">练习舞曲一般按比赛常用速度录制，但会额外提供慢速版本。初学阶段建议用慢速版把动作走顺，等不用分心数拍之后再换标准速度。桑巴与恰恰的速度差异明显，换曲时要注意别把节奏带乱。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="sec" id="review" aria-labelledby="rev-title">
+        <div class="sec-head">
+          <h2 id="rev-title">舞友评论</h2>
+          <span class="sub">来自练习者与观赛者</span>
+        </div>
+        <div class="cmts">
+          <div class="cmt"><div class="who"><span class="av">陈</span><span class="nm">陈屿舟</span><span class="lv">Lv.6</span><span class="tm">11-29</span></div><p>华尔兹那场决赛的俯视机位太有用了，右转步的重心衔接终于看明白，之前一直以为是自己腿没力。</p></div>
+          <div class="cmt"><div class="who"><span class="av">苏</span><span class="nm">苏晚棠</span><span class="lv">Lv.4</span><span class="tm">11-29</span></div><p>探戈甩头第 4 讲里那个常见错误对照很实在，我就是头转太早，导致整个框架散掉。</p></div>
+          <div class="cmt"><div class="who"><span class="av">何</span><span class="nm">何知野</span><span class="lv">Lv.8</span><span class="tm">11-28</span></div><p>恰恰新秀组附评分表这点做得好，自己排完序再对分数，差得最多的是音乐表现那一项。</p></div>
+          <div class="cmt"><div class="who"><span class="av">林</span><span class="nm">林砚清</span><span class="lv">Lv.3</span><span class="tm">11-28</span></div><p>维也纳华尔兹十二步更新有点慢，第三集等了一周多，不过质量确实稳，轨迹图很清楚。</p></div>
+          <div class="cmt"><div class="who"><span class="av">周</span><span class="nm">周聿白</span><span class="lv">Lv.5</span><span class="tm">11-27</span></div><p>伦巴重拍那个跟练片段循环功能很好用，单组反复练到不用想为止。</p></div>
+          <div class="cmt"><div class="who"><span class="av">吴</span><span class="nm">吴清和</span><span class="lv">Lv.2</span><span class="tm">11-27</span></div><p>刚接触国标，先看了快步职业组，说实话有点劝退，速度太快了，后来换华尔兹才缓过来。</p></div>
+          <div class="cmt"><div class="who"><span class="av">许</span><span class="nm">许南枝</span><span class="lv">Lv.7</span><span class="tm">11-26</span></div><p>桑巴练习曲的速度很准，之前用的曲子偏快，弹动一直跟不上，换了之后顺很多。</p></div>
+          <div class="cmt"><div class="who"><span class="av">郑</span><span class="nm">郑砚舟</span><span class="lv">Lv.4</span><span class="tm">11-26</span></div><p>狐步轨迹那期讲得偏理论，看第一遍有点懵，慢放对着看第二遍才懂外侧换步的路线。</p></div>
+          <div class="cmt"><div class="who"><span class="av">沈</span><span class="nm">沈听澜</span><span class="lv">Lv.6</span><span class="tm">11-25</span></div><p>选手档案里林知远的套路拆解很细，能看出他处理换向的方式和别人不太一样。</p></div>
+          <div class="cmt"><div class="who"><span class="av">罗</span><span class="nm">罗时予</span><span class="lv">Lv.3</span><span class="tm">11-25</span></div><p>希望多一些双人配合的教学，现在大部分是单人的动作分解，框架这块还是看不太懂。</p></div>
+          <div class="cmt"><div class="who"><span class="av">高</span><span class="nm">高见川</span><span class="lv">Lv.9</span><span class="tm">11-24</span></div><p>评分维度那部分讲得比较中肯，技术质量权重最高这点，看几场下来确实如此。</p></div>
+          <div class="cmt"><div class="who"><span class="av">崔</span><span class="nm">崔明夏</span><span class="lv">Lv.5</span><span class="tm">11-24</span></div><p>探戈的框架要求比想象中高，练了两周还是觉得两人接触点不稳，有没有更慢的分解？</p></div>
+          <div class="cmt"><div class="who"><span class="av">叶</span><span class="nm">叶知秋</span><span class="lv">Lv.4</span><span class="tm">11-23</span></div><p>整体内容挺全的，就是部分回放只有单一机位，看脚步细节不太够。</p></div>
+          <div class="cmt"><div class="who"><span class="av">唐</span><span class="nm">唐遇安</span><span class="lv">Lv.7</span><span class="tm">11-23</span></div><p>用 0.5 倍速看伦巴重拍，髋部到位的时机差别特别明显，这个方法推荐给新手。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="sec panel panel-pad" id="news" aria-labelledby="news-title">
+        <div class="sec-head">
+          <h2 id="news-title">相关资讯</h2>
+          <span class="sub">赛事与教学内容动态</span>
+        </div>
+        <div class="news">
+          <article>
+            <div class="ni"><img src="https://picsum.photos/seed/guobiao-news-a1/600/400" width="600" height="400" loading="lazy" alt="黑池冬季赛标准舞决赛现场"></div>
+            <div>
+              <h4><a href="#updates">黑池冬季赛标准舞决赛回放上线，附裁判逐项评分</a></h4>
+              <p class="nd">六对选手三轮完整版已放出，俯视机位可单独切换，评分字幕按技术质量与音乐表现分列。</p>
+              <time datetime="2026-11-29">2026-11-29</time>
+            </div>
+          </article>
+          <article>
+            <div class="ni"><img src="https://picsum.photos/seed/guobiao-news-b2/600/400" width="600" height="400" loading="lazy" alt="维也纳华尔兹教学录制现场"></div>
+            <div>
+              <h4><a href="#picks">《维也纳华尔兹基础十二步》第 3 集更新换向步</a></h4>
+              <p class="nd">本集补入左右脚轨迹图与节拍提示，换向步的落脚顺序讲得比前两集更细。</p>
+              <time datetime="2026-11-28">2026-11-28</time>
+            </div>
+          </article>
+          <article>
+            <div class="ni"><img src="https://picsum.photos/seed/guobiao-news-c3/600/400" width="600" height="400" loading="lazy" alt="拉丁舞恰恰新秀组评分表现场"></div>
+            <div>
+              <h4><a href="#picks">国内分站赛恰恰新秀组评分表公开，音乐表现分差最大</a></h4>
+              <p class="nd">半决赛评分表显示，进入决赛的六对选手在切分音处理上的分差集中在音乐表现一项。</p>
+              <time datetime="2026-11-27">2026-11-27</time>
+            </div>
+          </article>
+          <article>
+            <div class="ni"><img src="https://picsum.photos/seed/guobiao-news-d4/600/400" width="600" height="400" loading="lazy" alt="桑巴练习舞曲录制与节拍标注"></div>
+            <div>
+              <h4><a href="#picks">桑巴练习舞曲补齐无人生版本，支持长时间循环</a></h4>
+              <p class="nd">新版按 50 小节标准速录制，前 8 小节保留数拍人声，之后转为纯音乐便于连贯练习。</p>
+              <time datetime="2026-11-26">2026-11-26</time>
+            </div>
+          </article>
+          <article>
+            <div class="ni"><img src="https://picsum.photos/seed/guobiao-news-e5/600/400" width="600" height="400" loading="lazy" alt="快步舞职业组决赛高机位视角"></div>
+            <div>
+              <h4><a href="#picks">快步职业组决赛新增高机位与追步慢放标记</a></h4>
+              <p class="nd">追步与锁步段落加了时间点标记，可直接跳到对应位置比较四对选手的节奏密度。</p>
+              <time datetime="2026-11-25">2026-11-25</time>
+            </div>
+          </article>
+          <article>
+            <div class="ni"><img src="https://picsum.photos/seed/guobiao-news-f6/600/400" width="600" height="400" loading="lazy" alt="选手档案成绩与代表套路页面"></div>
+            <div>
+              <h4><a href="#rank">选手档案更新：林知远近三年赛场成绩与代表套路</a></h4>
+              <p class="nd">补充其在标准舞五项中的换向处理特点，并附两段可对照的回放时间点。</p>
+              <time datetime="2026-11-25">2026-11-25</time>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="sec" id="related" aria-labelledby="rel-title">
+        <div class="sec-head">
+          <h2 id="rel-title">相关推荐</h2>
+          <span class="sub">延伸方向与具体条目</span>
+        </div>
+        <div class="tags">
+          <a href="#picks">标准舞五项全能</a>
+          <a href="#picks">拉丁舞五项全能</a>
+          <a href="#deep">升降与摆荡原理</a>
+          <a href="#guide">双人框架稳定性训练</a>
+          <a href="#picks">探戈甩头时机</a>
+          <a href="#picks">恰恰切分音练习</a>
+          <a href="#cats">舞鞋与地板摩擦力</a>
+          <a href="#rank">选手赛场风格对比</a>
+        </div>
+      </section>
+
+      <!-- 11 榜单 -->
+      <section class="sec panel panel-pad" id="rank" aria-labelledby="rank-title">
+        <div class="sec-head">
+          <h2 id="rank-title">本周热门榜单</h2>
+          <span class="sub">按播放与收藏综合排序</span>
+        </div>
+        <div class="rank">
+          <a href="#picks"><span class="rk">1</span><span class="rn">黑池冬季赛·华尔兹五项决赛</span><span class="rv">9.6</span></a>
+          <a href="#picks"><span class="rk">2</span><span class="rn">维也纳华尔兹基础十二步</span><span class="rv">9.4</span></a>
+          <a href="#picks"><span class="rk">3</span><span class="rn">探戈常步与甩头分解·第 4 讲</span><span class="rv">9.2</span></a>
+          <a href="#picks"><span class="rk">4</span><span class="rn">国内分站赛·恰恰新秀组半决赛</span><span class="rv">8.9</span></a>
+          <a href="#picks"><span class="rk">5</span><span class="rn">伦巴重拍下沉与髋部控制</span><span class="rv">8.7</span></a>
+          <a href="#picks"><span class="rk">6</span><span class="rn">桑巴练习舞曲·50 小节标准速</span><span class="rv">8.6</span></a>
+          <a href="#picks"><span class="rk">7</span><span class="rn">快步舞·全国锦标赛职业组决赛</span><span class="rv">8.4</span></a>
+          <a href="#picks"><span class="rk">8</span><span class="rn">狐步舞的移动轨迹怎么看</span><span class="rv">8.3</span></a>
+        </div>
+      </section>
+
+    </div><!-- /main-col -->
+
+    <!-- 右侧辅助栏 -->
+    <aside class="side-col" aria-label="辅助信息">
+
+      <div class="side-panel">
+        <h2><i></i>今日赛程</h2>
+        <div class="in tight">
+          <ul class="side-list">
+            <li><span class="n">标准舞五项决赛</span><span class="t">20:30</span></li>
+            <li><span class="n">拉丁舞新秀组复赛</span><span class="t">18:00</span></li>
+            <li><span class="n">维也纳华尔兹单项</span><span class="t">16:15</span></li>
+            <li><span class="n">赛前热身机位开放</span><span class="t">20:15</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="side-panel">
+        <h2><i></i>最近更新</h2>
+        <div class="in tight">
+          <ul class="side-list">
+            <li><span class="n"><a href="#picks">华尔兹五项决赛回放</a></span><span class="t">11-29</span></li>
+            <li><span class="n"><a href="#picks">探戈分解·第 4 讲</a></span><span class="t">11-29</span></li>
+            <li><span class="n"><a href="#picks">维也纳华尔兹·第 3 集</a></span><span class="t">11-28</span></li>
+            <li><span class="n"><a href="#picks">恰恰新秀组评分表</a></span><span class="t">11-27</span></li>
+            <li><span class="n"><a href="#picks">伦巴跟练十六组</a></span><span class="t">11-27</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="side-panel">
+        <h2><i></i>舞友常搜</h2>
+        <div class="in">
+          <div class="tags" style="gap:6px">
+            <a href="#picks" style="font-size:12px;padding:4px 10px">华尔兹右转步</a>
+            <a href="#picks" style="font-size:12px;padding:4px 10px">探戈甩头</a>
+            <a href="#picks" style="font-size:12px;padding:4px 10px">恰恰切分音</a>
+            <a href="#picks" style="font-size:12px;padding:4px 10px">伦巴重拍</a>
+            <a href="#picks" style="font-size:12px;padding:4px 10px">桑巴弹动</a>
+            <a href="#deep" style="font-size:12px;padding:4px 10px">评分维度</a>
+          </div>
+        </div>
+        <p class="side-note">舞种名与选手名均可直接查找，找不到时试试只输入舞种。</p>
+      </div>
+
+      <div class="side-panel">
+        <h2><i></i>观赛提示</h2>
+        <div class="in">
+          <p style="font-size:12.5px;color:var(--ink-2);line-height:1.75;margin:0">决赛场次建议先看完整版建立整体观感，再用 0.5 倍速回看换向与落脚段落，比对效率最高。</p>
+        </div>
+      </div>
+
+    </aside>
+
+  </div><!-- /layout -->
+</div>
+</main>
+
+<!-- 页脚 -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="fin">
+      <div>
+        <div class="fbrand">
+          <svg class="mark" viewBox="0 0 40 40" role="img" aria-label="品牌图形">
+            <circle cx="20" cy="20" r="18.5" fill="#1567a8"/>
+            <circle cx="20" cy="20" r="14.5" fill="none" stroke="#f0c463" stroke-width="1.1" stroke-dasharray="3 3" opacity=".8"/>
+            <circle cx="20" cy="12.4" r="2.9" fill="#fff"/>
+            <path d="M20 15.6c-2.5 0-4 1.8-4 4.2v4.1l1.9.9v5.1h4.2v-5.1l1.9-.9v-4.1c0-2.4-1.5-4.2-4-4.2z" fill="#fff"/>
+          </svg>
+          <span class="fname">国标精品9999免费观看中文版</span>
+        </div>
+        <p>聚焦标准舞与拉丁舞赛事回放、逐拍教学分解与练习舞曲，按舞种与阶段整理，适合观赛者与练习者按需查找。</p>
+      </div>
+      <div>
+        <h4>舞种频道</h4>
+        <ul>
+          <li><a href="#picks">华尔兹</a></li>
+          <li><a href="#picks">探戈</a></li>
+          <li><a href="#picks">维也纳华尔兹</a></li>
+          <li><a href="#picks">恰恰</a></li>
+          <li><a href="#picks">伦巴</a></li>
+          <li><a href="#picks">桑巴</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#updates">赛事回放</a></li>
+          <li><a href="#updates">教学分解</a></li>
+          <li><a href="#cats">舞曲资源</a></li>
+          <li><a href="#rank">选手档案</a></li>
+          <li><a href="#deep">评分解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用说明</h4>
+        <ul>
+          <li><a href="#guide">观赛路径</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#review">舞友评论</a></li>
+          <li><a href="#news">相关资讯</a></li>
+          <li><a href="#related">延伸推荐</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bot">
+      <span>本站内容以舞蹈赛事与教学整理为主，条目信息与评分为站内示例数据，赛事版权归各主办方所有。</span>
+      <span>© 2026 国标精品9999免费观看中文版 · 内容仅供学习参考</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var q = document.getElementById('q');
+  var grid = document.getElementById('pickGrid');
+  var empty = document.getElementById('empty1');
+  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.card')) : [];
+
+  function filter(){
+    if(!q || !grid) return;
+    var v = q.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var key = (c.getAttribute('data-k') || '') + ' ' + c.textContent.toLowerCase();
+      var ok = !v || key.toLowerCase().indexOf(v) > -1;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    empty.classList.toggle('on', shown === 0 && !!v);
+  }
+  if(q){ q.addEventListener('input', filter); }
+
+  var top = document.getElementById('toTop');
+  if(top){
+    top.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+                                                                                                          </html>
